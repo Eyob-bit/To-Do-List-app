@@ -10,14 +10,11 @@ TaskFlow is a modern, responsive, and lightweight To-Do List web application des
 - **Micro-interactions:** Smooth CSS keyframe animations (`fadeUp` and `slideIn`) when loading the app and adding new tasks.
 - **Fully Responsive:** Perfectly centered card layout that adapts seamlessly to various screen sizes.
 
-## 🚀 Live Demo
-
-[Live Demo Link](https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/) *(Replace with your actual GitHub Pages link once hosted!)*
 
 ## 🛠️ Built With
 
 - **HTML5:** Semantic structure.
-- **CSS3:** Custom checkboxes, fluid layouts via Flexbox, dynamic UI transitions, and `@keyframes` animations.
+- **CSS:** Custom checkboxes, fluid layouts via Flexbox, dynamic UI transitions, and `@keyframes` animations.
 - **JavaScript (ES6):** Vanilla DOM manipulation and state management.
 - **Google Fonts:** Utilizing the clean and modern *Nunito* typeface.
 
@@ -27,4 +24,4 @@ To run this project locally, you don't need to install any servers or dependenci
 
 1. **Clone the repository:**
 ```bash
-   git clone [https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME.git](https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME.git)
+   git clone https://github.com/Eyob-bit/To-Do-List-app.git)
